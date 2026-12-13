@@ -42,6 +42,10 @@ db = SQLAlchemy(app)
 from project import models
 
 
+def Helloworld(num):
+    return num * num
+
+
 def login_required(f):
     @wraps(f)
     def decorated_function(*args, **kwargs):
